@@ -1,0 +1,17 @@
+# 大体积固件镜像，不随仓库推送（见 firmware/README.md）
+firmware/*.img
+firmware/*.rar
+firmware/*.zip
+
+# 归档与工作区临时产物
+archive/
+__pycache__/
+*.apk
+*.log
+*.cmd
+
+# 截图类（保留硬件参考图，见 docs/）
+*.png
+!docs/*.png
+*.jpg
+!docs/*.jpg
