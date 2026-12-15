@@ -8,7 +8,6 @@ archive/
 __pycache__/
 *.apk
 *.log
-*.cmd
 
 # 截图类（保留硬件参考图，见 docs/）
 *.png

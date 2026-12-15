@@ -81,3 +81,10 @@ on property:sys.boot_completed=1
 ```
 
 细节与回退见 [docs/K62-optimization-README.md](docs/K62-optimization-README.md)。
+
+## 本地归档位置
+
+本仓库在 D 盘的归档副本：`D:\K62\repo\`（含 git 历史）
+
+固件镜像不在此仓库内，放在 `D:\K62\firmware\`；刷机工具在 `D:\K62\tools\`；
+PhoenixSuit 在 `D:\K62\PhoenixSuit\`。详见 [firmware/README.md](firmware/README.md)。
