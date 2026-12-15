@@ -17,7 +17,8 @@ D:\K62\firmware\LeTian_A31S_4.4.2.img   532MB   多遥控器版
 
 - 全部为 Allwinner `IMAGEWTY` 格式，**PhoenixSuit 直接刷**
 - PhoenixSuit 与驱动在 `D:\K62\PhoenixSuit\`
-- 刷机脚本在 `D:\K62\tools\`（已适配新目录结构）
+- 刷机脚本在 `D:\K62\tools\`，已适配本目录结构
+  （`启动PhoenixSuit并载入*.cmd` 会自己 `cd` 到 `..\PhoenixSuit` 并加载 `..\firmware\*.img`）
 - FEL 进入方式（K62 无复位孔，只有待机键）：
   蓝灯 → 按一下变红 → 长按约 5 秒变蓝 → 插 A-A 线
 - 驱动：`Drivers\AW_Driver\usbdrv.inf`（`VID_1F3A&PID_EFE8`）

@@ -195,7 +195,6 @@ DeviceManager / IC / UUID / FastKey / StartActivity。
 2. **`/data` 重挂丢掉 `nomblk_io_submit` 会让所有 Java 进程死**。
    症状：`java.io.SyncFailedException: fsync failed: EINVAL`，`pm` 被 `Killed`。
    修法：`mount -o remount,rw,barrier=1,nomblk_io_submit,data=ordered,noauto_da_alloc /data`
-   （实际为 `nomblk_io_submit`）
 
 3. **LMK `minfree` 拉高会让 `pm` 被 OOM kill**。1GB 机器不要动这个。
 
